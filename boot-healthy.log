@@ -1,0 +1,13 @@
+Dec 12 08:00:01.000       1    1  INFO      procnto         QNX Neutrino 8.0 boot complete
+Dec 12 08:00:02.000     410    1  INFO      io-pkt          network stack online, eth0 link up
+Dec 12 08:00:03.000     512    1  INFO      devb-ram        ram disk mounted at /dev/ram0
+Dec 12 08:00:04.000     620    1  INFO      sensorhub       imu calibrated, bias within tolerance
+Dec 12 08:00:05.000     620    2  DEBUG1    sensorhub       sample rate set to 200 Hz
+Dec 12 08:00:09.000     700    1  NOTICE    ota-agent       update check: already current
+Dec 12 08:00:14.000     620    1  INFO      sensorhub       temperature nominal at 41 C
+Dec 12 08:00:20.000     410    1  INFO      io-pkt          dhcp lease renewed for 192.168.1.50
+Dec 12 08:00:31.000     800    1  INFO      telemetry       uplink batch of 128 records sent
+Dec 12 08:00:45.000     620    1  DEBUG1    sensorhub       fifo depth 3, no drops
+Dec 12 08:00:58.000     800    1  INFO      telemetry       heartbeat ok, rtt 12 ms
+Dec 12 08:01:05.000     620    1  INFO      sensorhub       temperature nominal at 42 C
+Dec 12 08:01:30.000     800    1  INFO      telemetry       uplink batch of 131 records sent

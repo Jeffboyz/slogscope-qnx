@@ -1,0 +1,25 @@
+Dec 12 08:00:01.000       1    1  INFO      procnto         QNX Neutrino 8.0 boot complete
+Dec 12 08:00:02.000     410    1  INFO      io-pkt          network stack online, eth0 link up
+Dec 12 08:00:03.000     620    1  INFO      sensorhub       imu calibrated, bias within tolerance
+Dec 12 08:00:06.000     620    2  WARNING   sensorhub       i2c bus latency rising, 8 ms
+Dec 12 08:00:08.000     620    2  ERROR     sensorhub       i2c read timeout on bus 1, retrying
+Dec 12 08:00:09.000     620    2  CRITICAL  sensorhub       imu stream stalled, watchdog bite imminent
+Dec 12 08:00:10.000     620    1  ERROR     sensorhub       watchdog timeout, restarting sensorhub
+Dec 12 08:00:12.000     620    2  ERROR     sensorhub       i2c read timeout on bus 1, retry 1
+Dec 12 08:00:13.000     620    2  ERROR     sensorhub       i2c read timeout on bus 1, retry 2
+Dec 12 08:00:14.000     620    2  ERROR     sensorhub       i2c read timeout on bus 1, retry 3
+Dec 12 08:00:15.000     620    2  ERROR     sensorhub       i2c read timeout on bus 1, retry 4
+Dec 12 08:00:16.000     620    2  ERROR     sensorhub       i2c read timeout on bus 1, retry 5
+Dec 12 08:00:17.000     620    2  ERROR     sensorhub       i2c read timeout on bus 1, retry 6
+Dec 12 08:00:25.000     900    1  ERROR     canbus          can frame dropped, error counter 40
+Dec 12 08:00:27.000     900    1  ERROR     canbus          can frame dropped, error counter 47
+Dec 12 08:00:29.000     900    1  ERROR     canbus          can frame dropped, error counter 54
+Dec 12 08:00:31.000     900    1  ERROR     canbus          can frame dropped, error counter 61
+Dec 12 08:00:33.000     900    1  ERROR     canbus          can frame dropped, error counter 68
+Dec 12 08:00:35.000     900    1  ERROR     canbus          can frame dropped, error counter 75
+Dec 12 08:00:40.000     410    1  WARNING   io-pkt          eth0 link flap detected
+Dec 12 08:00:44.000     700    1  ERROR     ota-agent       download failed, checksum mismatch
+Dec 12 08:00:50.000     620    1  CRITICAL  sensorhub       deadline missed for control loop, 14 ms late
+Dec 12 08:03:10.000       1    1  INFO      procnto         slogger2 buffer overwritten, messages dropped
+Dec 12 08:03:12.000     620    1  INFO      sensorhub       imu stream recovered after restart
+Dec 12 08:03:20.000     800    1  NOTICE    telemetry       uplink resumed, backlog 2048 records
