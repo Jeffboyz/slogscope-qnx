@@ -64,8 +64,8 @@ QNX image pipeline can fail the build when a new fault signature appears.
 slog2info -S > /tmp/boot.log        # named severities; plain slog2info also works
 
 # On the host:
-python3 slogscope.py analyze samples/sensor-fault.log \
-    --baseline samples/boot-healthy.log --out out
+python3 slogscope.py analyze sensor-fault.log \
+    --baseline boot-healthy.log --out out
 open out/report.html                # or xdg-open on Linux
 ```
 
